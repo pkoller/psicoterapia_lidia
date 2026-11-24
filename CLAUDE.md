@@ -93,6 +93,18 @@ aggiungi (o incrementa) un parametro `?v=N` negli URL `og:image` /
 l'anteprima per URL, quindi senza un URL nuovo continuano a mostrare
 l'immagine vecchia.
 
+## SEO
+
+- `robots.txt` e `sitemap.xml` nella root (URL assoluti sul dominio). La
+  sitemap elenca solo le due homepage (le pagine legali sono `noindex`).
+  Se aggiungi una pagina indicizzabile, aggiungila alla sitemap.
+- Nelle homepage: `<link rel="canonical">` e `hreflang` (`it`, `en`,
+  `x-default`) con URL **assoluti** (`/` e `/en/`), più un blocco JSON-LD
+  `MedicalBusiness` con nome, indirizzo, telefono e P.IVA: se cambiano i
+  dati di contatto, aggiorna anche questo blocco in entrambe le pagine.
+- Search Console e Google Business Profile vanno gestiti da Lidia (fuori dal
+  codice).
+
 ## Icone/illustrazioni SVG
 
 In `assets/img/`: icone lineari nei colori della palette (cuore, persone,

@@ -117,7 +117,7 @@ in CSS, aggiorna anche i colori `fill`/`stroke` in questi SVG.
 - Nome: Dott.ssa Lidia Simonetta Biacchi
 - Telefono / WhatsApp: +39 338 119 4532
 - Email: lalidiasimonetta@hotmail.com
-- Indirizzo studio: Via Carlo Poma, 2, 20900 Monza (MB), Italia
+- Indirizzo studio: Via Gaetano Casati, 7/A, 20900 Monza (MB), Italia
 - Partita IVA: 04301050136
 - Iscrizione Albo degli Psicologi della Lombardia: n. 5070 del 02/03/1999
 
